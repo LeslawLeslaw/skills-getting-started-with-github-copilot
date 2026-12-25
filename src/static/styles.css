@@ -74,6 +74,96 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid #dbe3ff;
+  border-left: 4px solid #3949ab;
+  border-radius: 6px;
+  background-color: #f2f4ff;
+  box-shadow: none;
+  width: 100%;
+}
+
+.participants-heading {
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participants-list {
+  padding-left: 0;
+  color: #424a70;
+  list-style: none;
+}
+
+.participants-list li {
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+
+.participants-list .participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 6px;
+  border-radius: 5px;
+}
+
+.participants-list .participant-item:hover {
+  background-color: #e7eaff;
+}
+
+.participant-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.participant-remove {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background-color: transparent;
+  color: #b3261e;
+}
+
+.participant-remove:hover {
+  border-color: #f1b6b2;
+  background-color: #ffebe9;
+  color: #8c1d18;
+}
+
+.participant-remove:focus-visible {
+  outline: 2px solid #3949ab;
+  outline-offset: 2px;
+}
+
+.participant-remove svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.participants-list li:last-child {
+  margin-bottom: 0;
+}
+
+.participants-list .no-participants {
+  color: #707793;
+  font-style: italic;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
